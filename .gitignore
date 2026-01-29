@@ -1,0 +1,47 @@
+# --- Unity Temporary Files ---
+[LogCheck]/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+
+# --- OS Generated Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- IDE & Compilation Files ---
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# --- VS Code ---
+.vscode/
+.history/
+
+# --- Unity Packages & Library (Only if they somehow end up inside) ---
+# 라이브러리 패키지 자체만 관리하므로 아래는 보통 불필요하지만 안전을 위해 추가
+/Library/
+/Packages/
+/ProjectSettings/
+/UserSettings/
+
+# --- Samples & Documentation Metadata ---
+# Samples~ 와 Documentation~ 폴더는 유니티가 .meta를 생성하지 않아야 하므로 
+# 혹시라도 생성된 메타데이터가 있다면 무시합니다.
+/[Samples~]/*.meta
+/[Documentation~]/*.meta

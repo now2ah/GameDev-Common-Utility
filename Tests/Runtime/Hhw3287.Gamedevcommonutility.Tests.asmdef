@@ -1,0 +1,11 @@
+{
+    "name": "Hhw3287.Gamedevcommonutility.Tests",
+    "references": [
+        "Hhw3287.Gamedevcommonutility"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

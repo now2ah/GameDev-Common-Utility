@@ -1,0 +1,14 @@
+{
+    "name": "Hhw3287.Gamedevcommonutility.Editor.Tests",
+    "references": [
+        "Hhw3287.Gamedevcommonutility.Editor",
+        "Hhw3287.Gamedevcommonutility"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

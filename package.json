@@ -1,0 +1,17 @@
+{
+	"name": "com.gdc.utils",
+	"displayName": "GameDev Common Utility",
+	"version": "0.1.0",
+	"description": "lightweight utility library for Unity designed to accelerate prototype development and standardize core game systems.",
+	"dependencies": {
+		"com.unity.test-framework": "1.6.0"
+	},
+	"author": {
+		"name": "Hae-won Hwang",
+		"url": "http://www.example.com",
+		"email": "example@email.com"
+	},
+	"changelogUrl": "https://example.com/changelog.html",
+	"documentationUrl": "https://example.com/",
+	"licensesUrl": "https://example.com/licensing.html"
+}
